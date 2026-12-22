@@ -40,7 +40,7 @@ metadata:
   namespace: financial-processing
 spec:
   serviceName: kafka-bonus-headless
-  replicas: 0
+  replicas: 3
   podManagementPolicy: Parallel
   persistentVolumeClaimRetentionPolicy:
     whenDeleted: Retain
