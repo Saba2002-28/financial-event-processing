@@ -1,0 +1,167 @@
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka-bonus-headless
+  namespace: financial-processing
+spec:
+  clusterIP: None
+  publishNotReadyAddresses: true
+  selector:
+    app: kafka-bonus
+  ports:
+    - name: broker
+      port: 9092
+      targetPort: 9092
+    - name: controller
+      port: 9093
+      targetPort: 9093
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka-bonus
+  namespace: financial-processing
+spec:
+  type: ClusterIP
+  selector:
+    app: kafka-bonus
+  ports:
+    - name: broker
+      port: 9092
+      targetPort: 9092
+
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: kafka-bonus
+  namespace: financial-processing
+spec:
+  serviceName: kafka-bonus-headless
+  replicas: 0
+  podManagementPolicy: Parallel
+  persistentVolumeClaimRetentionPolicy:
+    whenDeleted: Retain
+    whenScaled: Retain
+  selector:
+    matchLabels:
+      app: kafka-bonus
+  template:
+    metadata:
+      labels:
+        app: kafka-bonus
+    spec:
+      terminationGracePeriodSeconds: 60
+      initContainers:
+        - name: kafka-storage-init
+          image: apache/kafka:4.4.0
+          imagePullPolicy: IfNotPresent
+          command:
+            - sh
+            - -c
+            - |
+              ORDINAL="${POD_NAME##*-}"
+              NODE_ID=$((ORDINAL + 1))
+
+              case "$ORDINAL" in
+                0) DIRECTORY_ID="Y65UuK2zR3iXjsetneKuFA" ;;
+                1) DIRECTORY_ID="4YNS_QUSRYeJdDOfHuStHg" ;;
+                2) DIRECTORY_ID="hFhUB_cURNuzZbiUb7uBFg" ;;
+                *) echo "Unexpected broker ordinal: $ORDINAL"; exit 1 ;;
+              esac
+
+              INITIAL_CONTROLLERS="1@kafka-bonus-0.kafka-bonus-headless.financial-processing.svc.cluster.local:9093:Y65UuK2zR3iXjsetneKuFA,2@kafka-bonus-1.kafka-bonus-headless.financial-processing.svc.cluster.local:9093:4YNS_QUSRYeJdDOfHuStHg,3@kafka-bonus-2.kafka-bonus-headless.financial-processing.svc.cluster.local:9093:hFhUB_cURNuzZbiUb7uBFg"
+
+              cat > /config/server.properties <<EOF
+              process.roles=broker,controller
+              node.id=${NODE_ID}
+              controller.quorum.bootstrap.servers=kafka-bonus-0.kafka-bonus-headless.financial-processing.svc.cluster.local:9093,kafka-bonus-1.kafka-bonus-headless.financial-processing.svc.cluster.local:9093,kafka-bonus-2.kafka-bonus-headless.financial-processing.svc.cluster.local:9093
+              listeners=PLAINTEXT://:9092,CONTROLLER://:9093
+              advertised.listeners=PLAINTEXT://${POD_NAME}.kafka-bonus-headless.financial-processing.svc.cluster.local:9092
+              listener.security.protocol.map=CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+              controller.listener.names=CONTROLLER
+              inter.broker.listener.name=PLAINTEXT
+              log.dirs=/var/lib/kafka/data
+              log.cleaner.dedupe.buffer.size=16777216
+              log.cleaner.threads=1
+              default.replication.factor=3
+              min.insync.replicas=2
+              offsets.topic.replication.factor=3
+              transaction.state.log.replication.factor=3
+              transaction.state.log.min.isr=2
+              group.initial.rebalance.delay.ms=0
+              EOF
+
+              if [ ! -f /var/lib/kafka/data/meta.properties ]; then
+                echo "Formatting storage for broker ${NODE_ID}"
+                /opt/kafka/bin/kafka-storage.sh format \
+                  --config /config/server.properties \
+                  --cluster-id "_JkMQc8ARK2_EEf2skIDaQ" \
+                  --initial-controllers "$INITIAL_CONTROLLERS"
+              else
+                echo "Storage already formatted for broker ${NODE_ID}; skipping."
+              fi
+          env:
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          volumeMounts:
+            - name: kafka-data
+              mountPath: /var/lib/kafka/data
+            - name: kafka-config
+              mountPath: /config
+
+      containers:
+        - name: kafka
+          image: apache/kafka:4.4.0
+          imagePullPolicy: IfNotPresent
+          command:
+            - sh
+            - -c
+            - exec /opt/kafka/bin/kafka-server-start.sh /config/server.properties
+          ports:
+            - name: broker
+              containerPort: 9092
+            - name: controller
+              containerPort: 9093
+          env:
+            - name: KAFKA_HEAP_OPTS
+              value: "-Xms256m -Xmx256m"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          volumeMounts:
+            - name: kafka-data
+              mountPath: /var/lib/kafka/data
+            - name: kafka-config
+              mountPath: /config
+
+      volumes:
+        - name: kafka-config
+          emptyDir: {}
+
+  volumeClaimTemplates:
+    - metadata:
+        name: kafka-data
+      spec:
+        accessModes:
+          - ReadWriteOnce
+        storageClassName: standard
+        resources:
+          requests:
+            storage: 2Gi
+
