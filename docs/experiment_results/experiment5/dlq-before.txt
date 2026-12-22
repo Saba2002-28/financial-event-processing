@@ -1,0 +1,3 @@
+financial-transactions-dlq:0:2
+financial-transactions-dlq:1:0
+financial-transactions-dlq:2:0

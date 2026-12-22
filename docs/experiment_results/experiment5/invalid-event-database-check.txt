@@ -1,0 +1,6 @@
+ result_type | count 
+-------------+-------
+ analytics   |     0
+ fraud       |     0
+(2 rows)
+
