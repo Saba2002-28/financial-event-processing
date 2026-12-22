@@ -1,0 +1,2 @@
+Option --property is deprecated and will be removed in a future version. Use --formatter-property instead.
+Partition:1	Offset:83	A0004	{"event_id": "EVT-8255f8e66e3840699b47bcf0ce5c762f", "transaction_id": "TRX-96274198fd1d4afd90d90aea6b56b9bb", "account_id": "A0004", "transaction_type": "DEPOSIT", "amount": "473.92", "currency": "USD", "timestamp": "2026-12-16T16:13:30.643699+00:00", "status": "COMPLETED"}

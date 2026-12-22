@@ -1,0 +1,8 @@
+    result_type    |               event_id               
+-------------------+--------------------------------------
+ analytics-group   | EVT-8255f8e66e3840699b47bcf0ce5c762f
+ analytics_results | EVT-8255f8e66e3840699b47bcf0ce5c762f
+ fraud-group       | EVT-8255f8e66e3840699b47bcf0ce5c762f
+ fraud_results     | EVT-8255f8e66e3840699b47bcf0ce5c762f
+(4 rows)
+

@@ -1,0 +1,2 @@
+GROUP           TOPIC                  PARTITION  NEW-OFFSET
+analytics-group financial-transactions 1          83

@@ -1,0 +1,6 @@
+    result_type    | count 
+-------------------+-------
+ analytics_results |     1
+ processed_events  |     2
+(2 rows)
+
