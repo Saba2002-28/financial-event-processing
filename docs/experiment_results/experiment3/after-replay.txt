@@ -1,0 +1,7 @@
+    table_name     | count 
+-------------------+-------
+ analytics_results |     1
+ fraud_results     |     1
+ processed_events  |     2
+(3 rows)
+
