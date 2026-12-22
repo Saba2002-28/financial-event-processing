@@ -1,3 +1,6 @@
+########### only creates some events. Not used as the actual Producer for the project.
+
+
 apiVersion: batch/v1
 kind: Job
 metadata:
