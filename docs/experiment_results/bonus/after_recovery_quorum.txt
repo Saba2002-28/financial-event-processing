@@ -1,0 +1,8 @@
+ClusterId:              _JkMQc8ARK2_EEf2skIDaQ
+LeaderId:               2
+LeaderEpoch:            955
+HighWatermark:          3195
+MaxFollowerLag:         2
+MaxFollowerLagTimeMs:   1358
+CurrentVoters:          [{"id": 1, "directoryId": "Y65UuK2zR3iXjsetneKuFA", "endpoints": ["CONTROLLER://kafka-bonus-0.kafka-bonus-headless.financial-processing.svc.cluster.local:9093"]}, {"id": 2, "directoryId": "4YNS_QUSRYeJdDOfHuStHg", "endpoints": ["CONTROLLER://kafka-bonus-1.kafka-bonus-headless.financial-processing.svc.cluster.local:9093"]}, {"id": 3, "directoryId": "hFhUB_cURNuzZbiUb7uBFg", "endpoints": ["CONTROLLER://kafka-bonus-2.kafka-bonus-headless.financial-processing.svc.cluster.local:9093"]}]
+CurrentObservers:       []

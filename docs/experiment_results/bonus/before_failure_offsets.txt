@@ -1,0 +1,3 @@
+financial-transactions-bonus:0:46
+financial-transactions-bonus:1:19
+financial-transactions-bonus:2:18

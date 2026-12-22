@@ -1,0 +1,4 @@
+NAME            READY   STATUS    RESTARTS   AGE
+kafka-bonus-0   1/1     Running   0          43m
+kafka-bonus-1   1/1     Running   0          43m
+kafka-bonus-2   1/1     Running   0          3m44s
