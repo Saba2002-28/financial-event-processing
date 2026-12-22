@@ -70,7 +70,6 @@ Both consumer services independently receive the events published to Kafka. Each
 | Kubernetes | Container orchestration |
 | Minikube | Local Kubernetes environment |
 | YAML | Kubernetes resource configuration |
-| Git | Version control |
 
 ## Core Components
 
@@ -396,7 +395,6 @@ To run the project locally, the following tools are required:
 - Docker Desktop
 - Minikube
 - kubectl
-- Git
 
 The Python applications are deployed as Docker containers, so a separate local Python installation is not required for the Kubernetes deployment.
 
