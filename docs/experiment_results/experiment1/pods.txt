@@ -1,0 +1,7 @@
+NAME                                  READY   STATUS      RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+analytics-consumer-76c68c6494-lsw6f   1/1     Running     0             11m     10.244.0.10   minikube   <none>           <none>
+analytics-consumer-76c68c6494-lwr9k   1/1     Running     8 (31m ago)   3d17h   10.244.0.9    minikube   <none>           <none>
+financial-postgres-0                  1/1     Running     7 (29m ago)   4d      10.244.0.4    minikube   <none>           <none>
+fraud-consumer-799859d684-7z6wd       1/1     Running     8 (31m ago)   3d17h   10.244.0.5    minikube   <none>           <none>
+kafka-0                               1/1     Running     7 (36m ago)   6d17h   10.244.0.8    minikube   <none>           <none>
+kafka-connect-test                    0/1     Completed   0             6d17h   <none>        minikube   <none>           <none>

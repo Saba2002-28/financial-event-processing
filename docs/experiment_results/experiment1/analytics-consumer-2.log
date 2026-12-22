@@ -1,0 +1,15 @@
+2026-12-16T10:33:56.577112634Z Analytics result saved: EVT-37e15ca4d05847739708b4ecd33c55e9
+2026-12-16T10:33:56.577145637Z {'event_id': 'EVT-37e15ca4d05847739708b4ecd33c55e9', 'transaction_id': 'TRX-beafcb796a464275873d2303aad2443b', 'account_id': 'A0003', 'transaction_type': 'DEPOSIT', 'amount': '792.65', 'balance_change': '792.65', 'currency': 'USD'}
+2026-12-16T10:33:56.580584949Z Kafka offset committed: 28
+2026-12-16T10:34:36.489861058Z Analytics result saved: EVT-d5b50255cb394567b1333668bdb850d8
+2026-12-16T10:34:36.489878160Z {'event_id': 'EVT-d5b50255cb394567b1333668bdb850d8', 'transaction_id': 'TRX-87915758d1c842f1a2ac125712e3a1ab', 'account_id': 'A0003', 'transaction_type': 'DEPOSIT', 'amount': '323.56', 'balance_change': '323.56', 'currency': 'USD'}
+2026-12-16T10:34:36.494252131Z Kafka offset committed: 29
+2026-12-16T10:34:41.502701566Z Analytics result saved: EVT-f996486a0d124fee99ee651600bbb589
+2026-12-16T10:34:41.502862291Z {'event_id': 'EVT-f996486a0d124fee99ee651600bbb589', 'transaction_id': 'TRX-485e93341dd6462da7df77df3be4a42b', 'account_id': 'A0003', 'transaction_type': 'WITHDRAWAL', 'amount': '231.99', 'balance_change': '-231.99', 'currency': 'USD'}
+2026-12-16T10:34:41.512480568Z Kafka offset committed: 30
+2026-12-16T10:35:01.492453820Z Analytics result saved: EVT-fcd583cb06a24d869d5384eaad6f5cb9
+2026-12-16T10:35:01.492993701Z {'event_id': 'EVT-fcd583cb06a24d869d5384eaad6f5cb9', 'transaction_id': 'TRX-d8122b905ee44320ad9a6664adbaee0d', 'account_id': 'A0003', 'transaction_type': 'DEPOSIT', 'amount': '574.48', 'balance_change': '574.48', 'currency': 'USD'}
+2026-12-16T10:35:01.495515978Z Kafka offset committed: 31
+2026-12-16T10:35:21.541762445Z Analytics result saved: EVT-0ca2db003d394307a4d78a0948bc1200
+2026-12-16T10:35:21.541801351Z {'event_id': 'EVT-0ca2db003d394307a4d78a0948bc1200', 'transaction_id': 'TRX-412611fc20fe4bbc9fb1e1c1b7ebee30', 'account_id': 'A0003', 'transaction_type': 'DEPOSIT', 'amount': '507.79', 'balance_change': '507.79', 'currency': 'USD'}
+2026-12-16T10:35:21.544006158Z Kafka offset committed: 32
