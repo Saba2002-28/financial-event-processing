@@ -452,11 +452,8 @@ The exact resource names and manifest paths should match the files in the reposi
 
 The current implementation uses a simplified financial transaction model:
 
-- Only `DEPOSIT` and `WITHDRAWAL` operations are supported.
 - Transactions use USD and five predefined accounts.
 - The Producer generates synthetic transactions at five-second intervals.
-- All generated transactions have the `COMPLETED` status.
-- Financial Analytics calculates balance changes per event but does not maintain cumulative account balances or transaction history.
 - Fraud Detection uses a fixed threshold rather than advanced behavioral analysis or machine learning.
 - The core Kafka deployment uses a single broker, so it does not provide broker-level high availability.
 - PostgreSQL runs as a single replica and does not provide database high availability.
