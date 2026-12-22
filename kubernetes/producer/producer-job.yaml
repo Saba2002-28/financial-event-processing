@@ -1,0 +1,17 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: financial-producer
+  namespace: financial-processing
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: financial-producer
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: producer
+          image: financial-producer:1.0
+          imagePullPolicy: IfNotPresent
