@@ -1,0 +1,66 @@
+2026-12-16T10:30:48.045683600Z Financial Analytics Consumer started.
+2026-12-16T10:30:48.045741009Z Listening to topic: financial-transactions
+2026-12-16T10:30:48.045746110Z Consumer group: analytics-group
+2026-12-16T10:33:47.667266435Z Analytics result saved: EVT-575fac9fe2f8469e8d16a56971086c70
+2026-12-16T10:33:47.667298640Z {'event_id': 'EVT-575fac9fe2f8469e8d16a56971086c70', 'transaction_id': 'TRX-56a70f7930524fab80f2fb665f4f7a87', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '738.93', 'balance_change': '738.93', 'currency': 'USD'}
+2026-12-16T10:33:48.227224037Z Kafka offset committed: 31
+2026-12-16T10:33:51.676438878Z Analytics result saved: EVT-d24bbeebfdf64bb794844a92099a20fc
+2026-12-16T10:33:51.676469181Z {'event_id': 'EVT-d24bbeebfdf64bb794844a92099a20fc', 'transaction_id': 'TRX-ef13e9ac96e3455ba4e7f292c40a234e', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '825.07', 'balance_change': '-825.07', 'currency': 'USD'}
+2026-12-16T10:33:51.679745874Z Kafka offset committed: 81
+2026-12-16T10:34:01.478793723Z Analytics result saved: EVT-43bf8b5efa3540daa6fe3fc26cc00424
+2026-12-16T10:34:01.478860033Z {'event_id': 'EVT-43bf8b5efa3540daa6fe3fc26cc00424', 'transaction_id': 'TRX-14c478fd84b8460bac9e4824442b1b24', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '906.19', 'balance_change': '-906.19', 'currency': 'USD'}
+2026-12-16T10:34:01.481002364Z Kafka offset committed: 82
+2026-12-16T10:34:06.470923990Z Analytics result saved: EVT-9bda25e80c9741a5b5cc67f9c71b4736
+2026-12-16T10:34:06.470950894Z {'event_id': 'EVT-9bda25e80c9741a5b5cc67f9c71b4736', 'transaction_id': 'TRX-334c512cd45e4aefa83c0da87f62a919', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '641.26', 'balance_change': '641.26', 'currency': 'USD'}
+2026-12-16T10:34:06.471147225Z Kafka offset committed: 83
+2026-12-16T10:34:11.457907430Z Analytics result saved: EVT-913f28a8a92b4c6ebdf9011c5edf9481
+2026-12-16T10:34:11.457932734Z {'event_id': 'EVT-913f28a8a92b4c6ebdf9011c5edf9481', 'transaction_id': 'TRX-2ec07ca65127498cb5faf214ae5a44d7', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '534.90', 'balance_change': '-534.90', 'currency': 'USD'}
+2026-12-16T10:34:11.460359196Z Kafka offset committed: 84
+2026-12-16T10:34:16.549034898Z Analytics result saved: EVT-5573acda35f04e6f9b5a43eca0b041d1
+2026-12-16T10:34:16.549166713Z {'event_id': 'EVT-5573acda35f04e6f9b5a43eca0b041d1', 'transaction_id': 'TRX-b02571993c02420f98c66a3dafac2250', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '395.22', 'balance_change': '-395.22', 'currency': 'USD'}
+2026-12-16T10:34:16.551743506Z Kafka offset committed: 85
+2026-12-16T10:34:21.498041234Z Analytics result saved: EVT-67f07eba7ed94e06a5b9cb5b78216336
+2026-12-16T10:34:21.498128644Z {'event_id': 'EVT-67f07eba7ed94e06a5b9cb5b78216336', 'transaction_id': 'TRX-42df01ced477421eabafee54e3579f34', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '100.14', 'balance_change': '-100.14', 'currency': 'USD'}
+2026-12-16T10:34:21.519494276Z Kafka offset committed: 86
+2026-12-16T10:34:26.512557508Z Analytics result saved: EVT-d0c5a0f0a891444ea8bda444a330c67a
+2026-12-16T10:34:26.512607616Z {'event_id': 'EVT-d0c5a0f0a891444ea8bda444a330c67a', 'transaction_id': 'TRX-c23c2d2ea2274fad9fe699c20d54b195', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '473.25', 'balance_change': '-473.25', 'currency': 'USD'}
+2026-12-16T10:34:26.516523599Z Kafka offset committed: 87
+2026-12-16T10:34:31.511544726Z Analytics result saved: EVT-a96758dad74c480d9cfa13dfc28ba3b8
+2026-12-16T10:34:31.511582832Z {'event_id': 'EVT-a96758dad74c480d9cfa13dfc28ba3b8', 'transaction_id': 'TRX-884e22d31d4744988dcc30b38dc5cfc1', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '789.87', 'balance_change': '-789.87', 'currency': 'USD'}
+2026-12-16T10:34:31.517905801Z Kafka offset committed: 88
+2026-12-16T10:34:46.494834361Z Analytics result saved: EVT-99b3c0260b5e4b95a94288cf2df5f9e3
+2026-12-16T10:34:46.494880668Z {'event_id': 'EVT-99b3c0260b5e4b95a94288cf2df5f9e3', 'transaction_id': 'TRX-fed873540f6348a4815d442ebc06d053', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '969.43', 'balance_change': '-969.43', 'currency': 'USD'}
+2026-12-16T10:34:46.494885968Z Kafka offset committed: 89
+2026-12-16T10:34:51.564689641Z Analytics result saved: EVT-2a1cc5c17e2a42e2be328bb48060777a
+2026-12-16T10:34:51.564752951Z {'event_id': 'EVT-2a1cc5c17e2a42e2be328bb48060777a', 'transaction_id': 'TRX-900cd15591cd490996ff288bbca87f4c', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '345.71', 'balance_change': '345.71', 'currency': 'USD'}
+2026-12-16T10:34:51.567659494Z Kafka offset committed: 90
+2026-12-16T10:34:56.493468923Z Analytics result saved: EVT-c3a905e053e848de93cf59bf497f6258
+2026-12-16T10:34:56.493497227Z {'event_id': 'EVT-c3a905e053e848de93cf59bf497f6258', 'transaction_id': 'TRX-4113fd9b36374b32ab2f5e9a31e33937', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '754.32', 'balance_change': '754.32', 'currency': 'USD'}
+2026-12-16T10:34:56.495210083Z Kafka offset committed: 91
+2026-12-16T10:35:06.557400395Z Analytics result saved: EVT-3f895621b15c461bb3fba9e964a76b94
+2026-12-16T10:35:06.557429699Z {'event_id': 'EVT-3f895621b15c461bb3fba9e964a76b94', 'transaction_id': 'TRX-5c7e4fcfb67e4842b9eb12145aab1356', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '26.88', 'balance_change': '-26.88', 'currency': 'USD'}
+2026-12-16T10:35:06.559516519Z Kafka offset committed: 92
+2026-12-16T10:35:11.638013806Z Analytics result saved: EVT-134766c8bffd40c8b058af6ddb76416d
+2026-12-16T10:35:11.638129723Z {'event_id': 'EVT-134766c8bffd40c8b058af6ddb76416d', 'transaction_id': 'TRX-25ac1744404e400f95a7be67f9dfa8b6', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '270.63', 'balance_change': '270.63', 'currency': 'USD'}
+2026-12-16T10:35:11.639976406Z Kafka offset committed: 32
+2026-12-16T10:35:16.505904432Z Analytics result saved: EVT-5378e4592ee3413b9e85e45fcfc9b3e0
+2026-12-16T10:35:16.505933136Z {'event_id': 'EVT-5378e4592ee3413b9e85e45fcfc9b3e0', 'transaction_id': 'TRX-651a951124c64d76a3af3f97f62cfdad', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '497.04', 'balance_change': '497.04', 'currency': 'USD'}
+2026-12-16T10:35:16.509057915Z Kafka offset committed: 93
+2026-12-16T10:35:26.872863037Z Analytics result saved: EVT-408fd472494d4ae49023a4dc36b99323
+2026-12-16T10:35:26.872897442Z {'event_id': 'EVT-408fd472494d4ae49023a4dc36b99323', 'transaction_id': 'TRX-b8d2daf4755c4c54a13849e3563d2166', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '43.44', 'balance_change': '-43.44', 'currency': 'USD'}
+2026-12-16T10:35:26.875418494Z Kafka offset committed: 94
+2026-12-16T10:35:31.578380308Z Analytics result saved: EVT-c5d2d1ceee6e464e8bae13472cc29588
+2026-12-16T10:35:31.578413013Z {'event_id': 'EVT-c5d2d1ceee6e464e8bae13472cc29588', 'transaction_id': 'TRX-39591884a36b4b199755a330a0795b8a', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '952.65', 'balance_change': '-952.65', 'currency': 'USD'}
+2026-12-16T10:35:31.580162275Z Kafka offset committed: 33
+2026-12-16T10:35:36.853328930Z Analytics result saved: EVT-d9625e77a36d494ba36ebe2fbbf2f451
+2026-12-16T10:35:36.853364235Z {'event_id': 'EVT-d9625e77a36d494ba36ebe2fbbf2f451', 'transaction_id': 'TRX-b72ffacbb7aa45a39e07b3d8e2b24131', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '992.04', 'balance_change': '-992.04', 'currency': 'USD'}
+2026-12-16T10:35:36.864086326Z Kafka offset committed: 95
+2026-12-16T10:35:41.596685110Z Analytics result saved: EVT-2717b9a646f7460da70393593184a6db
+2026-12-16T10:35:41.596731617Z {'event_id': 'EVT-2717b9a646f7460da70393593184a6db', 'transaction_id': 'TRX-f17833c6e60b433abd71f3fd1826c013', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '592.85', 'balance_change': '-592.85', 'currency': 'USD'}
+2026-12-16T10:35:41.599766167Z Kafka offset committed: 96
+2026-12-16T10:35:46.575779025Z Analytics result saved: EVT-439a00c633334da9ab3c3d8c0ef210e6
+2026-12-16T10:35:46.575809929Z {'event_id': 'EVT-439a00c633334da9ab3c3d8c0ef210e6', 'transaction_id': 'TRX-401b590517004e92975aa3cb70ffaab4', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '138.18', 'balance_change': '138.18', 'currency': 'USD'}
+2026-12-16T10:35:46.578467087Z Kafka offset committed: 34
+2026-12-16T10:35:51.573195812Z Analytics result saved: EVT-4b09447a6ec74a38bfec7eb21ed4c0e5
+2026-12-16T10:35:51.573271721Z {'event_id': 'EVT-4b09447a6ec74a38bfec7eb21ed4c0e5', 'transaction_id': 'TRX-b1e3ee31e7ff42be9a50ad87a306be50', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '348.37', 'balance_change': '348.37', 'currency': 'USD'}
+2026-12-16T10:35:51.578311663Z Kafka offset committed: 35
