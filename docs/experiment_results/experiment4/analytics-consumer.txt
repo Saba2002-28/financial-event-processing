@@ -1,0 +1,23 @@
+Analytics result saved: EVT-REPLAY-DAY9-001
+{'event_id': 'EVT-REPLAY-DAY9-001', 'transaction_id': 'TRX-REPLAY-DAY9-001', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '125.00', 'balance_change': '125.00', 'currency': 'USD'}
+Kafka offset committed: 97
+Duplicate event skipped: EVT-REPLAY-DAY9-001
+Kafka offset committed: 98
+Analytics result saved: EVT-ORDER-A0003-001
+{'event_id': 'EVT-ORDER-A0003-001', 'transaction_id': 'TRX-ORDER-A0003-001', 'account_id': 'A0003', 'transaction_type': 'DEPOSIT', 'amount': '200.00', 'balance_change': '200.00', 'currency': 'USD'}
+Kafka offset committed: 33
+Analytics result saved: EVT-ORDER-A0003-002
+{'event_id': 'EVT-ORDER-A0003-002', 'transaction_id': 'TRX-ORDER-A0003-002', 'account_id': 'A0003', 'transaction_type': 'WITHDRAWAL', 'amount': '40.00', 'balance_change': '-40.00', 'currency': 'USD'}
+Kafka offset committed: 34
+Analytics result saved: EVT-ORDER-A0003-003
+{'event_id': 'EVT-ORDER-A0003-003', 'transaction_id': 'TRX-ORDER-A0003-003', 'account_id': 'A0003', 'transaction_type': 'DEPOSIT', 'amount': '75.00', 'balance_change': '75.00', 'currency': 'USD'}
+Kafka offset committed: 35
+Analytics result saved: EVT-ORDER-A0001-001
+{'event_id': 'EVT-ORDER-A0001-001', 'transaction_id': 'TRX-ORDER-A0001-001', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '100.00', 'balance_change': '100.00', 'currency': 'USD'}
+Kafka offset committed: 99
+Analytics result saved: EVT-ORDER-A0001-002
+{'event_id': 'EVT-ORDER-A0001-002', 'transaction_id': 'TRX-ORDER-A0001-002', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '25.00', 'balance_change': '-25.00', 'currency': 'USD'}
+Kafka offset committed: 100
+Analytics result saved: EVT-ORDER-A0001-003
+{'event_id': 'EVT-ORDER-A0001-003', 'transaction_id': 'TRX-ORDER-A0001-003', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '50.00', 'balance_change': '50.00', 'currency': 'USD'}
+Kafka offset committed: 101
