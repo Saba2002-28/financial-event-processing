@@ -1,0 +1,5 @@
+Fraud result saved: EVT-REPLAY-DAY9-001
+{'event_id': 'EVT-REPLAY-DAY9-001', 'transaction_id': 'TRX-REPLAY-DAY9-001', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '125.00', 'currency': 'USD', 'is_suspicious': False, 'reason': 'No suspicious activity detected.'}
+Kafka offset committed: 97
+Duplicate event skipped: EVT-REPLAY-DAY9-001
+Kafka offset committed: 98
