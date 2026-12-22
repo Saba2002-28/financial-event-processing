@@ -1,0 +1,5 @@
+Financial Analytics Consumer started.
+Listening to topic: financial-transactions
+Consumer group: analytics-group
+Duplicate event skipped: EVT-8255f8e66e3840699b47bcf0ce5c762f
+Kafka offset committed: 83
