@@ -1,0 +1,4 @@
+Option --property is deprecated and will be removed in a future version. Use --formatter-property instead.
+Partition:2	Offset:33	A0003	{"event_id":"EVT-ORDER-A0003-001","transaction_id":"TRX-ORDER-A0003-001","account_id":"A0003","transaction_type":"DEPOSIT","amount":"200.00","currency":"USD","timestamp":"2026-12-16T14:01:00Z","status":"COMPLETED"}
+Partition:2	Offset:34	A0003	{"event_id":"EVT-ORDER-A0003-002","transaction_id":"TRX-ORDER-A0003-002","account_id":"A0003","transaction_type":"WITHDRAWAL","amount":"40.00","currency":"USD","timestamp":"2026-12-16T14:03:00Z","status":"COMPLETED"}
+Partition:2	Offset:35	A0003	{"event_id":"EVT-ORDER-A0003-003","transaction_id":"TRX-ORDER-A0003-003","account_id":"A0003","transaction_type":"DEPOSIT","amount":"75.00","currency":"USD","timestamp":"2026-12-16T14:05:00Z","status":"COMPLETED"}

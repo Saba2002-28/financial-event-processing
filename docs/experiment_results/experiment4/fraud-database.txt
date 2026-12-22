@@ -1,0 +1,10 @@
+      event_id       | account_id | transaction_type | amount | is_suspicious 
+---------------------+------------+------------------+--------+---------------
+ EVT-ORDER-A0001-001 | A0001      | DEPOSIT          | 100.00 | f
+ EVT-ORDER-A0001-002 | A0001      | WITHDRAWAL       |  25.00 | f
+ EVT-ORDER-A0001-003 | A0001      | DEPOSIT          |  50.00 | f
+ EVT-ORDER-A0003-001 | A0003      | DEPOSIT          | 200.00 | f
+ EVT-ORDER-A0003-002 | A0003      | WITHDRAWAL       |  40.00 | f
+ EVT-ORDER-A0003-003 | A0003      | DEPOSIT          |  75.00 | f
+(6 rows)
+
