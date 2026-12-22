@@ -1,0 +1,315 @@
+Analytics result saved: EVT-3c0ea853129943a6952531b1f25f7953
+{'event_id': 'EVT-3c0ea853129943a6952531b1f25f7953', 'transaction_id': 'TRX-69dbc6ed5cd3415d92a118457acfa887', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '521.85', 'balance_change': '-521.85', 'currency': 'USD'}
+Kafka offset committed: 137
+Analytics result saved: EVT-c6b040f9c3ae4331a0e76ebd94db6f4c
+{'event_id': 'EVT-c6b040f9c3ae4331a0e76ebd94db6f4c', 'transaction_id': 'TRX-2dc99ec7d5fc45a8adc3e14c57b980b7', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '997.44', 'balance_change': '-997.44', 'currency': 'USD'}
+Kafka offset committed: 138
+Analytics result saved: EVT-e16495815034423499f6dd777d4978d5
+{'event_id': 'EVT-e16495815034423499f6dd777d4978d5', 'transaction_id': 'TRX-accae629a25c4664a519ed12999fec2d', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '19.71', 'balance_change': '-19.71', 'currency': 'USD'}
+Kafka offset committed: 53
+Analytics result saved: EVT-af178124353d49899f6286a3c2a6c5f1
+{'event_id': 'EVT-af178124353d49899f6286a3c2a6c5f1', 'transaction_id': 'TRX-a9d3ecc2734c4eb3b1f4d97127f67d98', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '321.43', 'balance_change': '-321.43', 'currency': 'USD'}
+Kafka offset committed: 139
+Analytics result saved: EVT-45c49fa1cce34ef7b1b89711a5550b98
+{'event_id': 'EVT-45c49fa1cce34ef7b1b89711a5550b98', 'transaction_id': 'TRX-f68958f3644c4c3cb1e2ace67158649b', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '274.12', 'balance_change': '274.12', 'currency': 'USD'}
+Kafka offset committed: 54
+Analytics result saved: EVT-a30bec7eb56c4bf0ba97a619e02c7639
+{'event_id': 'EVT-a30bec7eb56c4bf0ba97a619e02c7639', 'transaction_id': 'TRX-37a82b0db9514a658faaf58afc3f600d', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '240.43', 'balance_change': '-240.43', 'currency': 'USD'}
+Kafka offset committed: 140
+Analytics result saved: EVT-d757ac50965046b99a27b59423fd5f1d
+{'event_id': 'EVT-d757ac50965046b99a27b59423fd5f1d', 'transaction_id': 'TRX-aa569b5a988e40d9a9d18bfd3ce62e34', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '988.38', 'balance_change': '988.38', 'currency': 'USD'}
+Kafka offset committed: 141
+Analytics result saved: EVT-4b77db3d50c84e38b14b2a4726e0f1aa
+{'event_id': 'EVT-4b77db3d50c84e38b14b2a4726e0f1aa', 'transaction_id': 'TRX-6d04c755bf744797ba67e58b750f4618', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '55.26', 'balance_change': '55.26', 'currency': 'USD'}
+Kafka offset committed: 142
+Analytics result saved: EVT-613e0257794a456d888ae2cd22acd055
+{'event_id': 'EVT-613e0257794a456d888ae2cd22acd055', 'transaction_id': 'TRX-0677e9ac4471465e872681166c95a592', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '591.77', 'balance_change': '591.77', 'currency': 'USD'}
+Kafka offset committed: 143
+Analytics result saved: EVT-062bc901efd24eafb615fccc2707c4a7
+{'event_id': 'EVT-062bc901efd24eafb615fccc2707c4a7', 'transaction_id': 'TRX-373772ae33bc467b9dc3b6ffd9fc7401', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '139.88', 'balance_change': '-139.88', 'currency': 'USD'}
+Kafka offset committed: 144
+Analytics result saved: EVT-942e0d7bb5544ef7876e5f9806e5a184
+{'event_id': 'EVT-942e0d7bb5544ef7876e5f9806e5a184', 'transaction_id': 'TRX-f27d55f59b5c42c1931e6d5df017cf42', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '930.32', 'balance_change': '-930.32', 'currency': 'USD'}
+Kafka offset committed: 55
+Analytics result saved: EVT-a355ede321d14dd8be1dc4387e7aa1c3
+{'event_id': 'EVT-a355ede321d14dd8be1dc4387e7aa1c3', 'transaction_id': 'TRX-b92a10be72f047919e35d4b68a23d4c5', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '436.85', 'balance_change': '436.85', 'currency': 'USD'}
+Kafka offset committed: 145
+Analytics result saved: EVT-f763d805701742ca89062b629ea5f617
+{'event_id': 'EVT-f763d805701742ca89062b629ea5f617', 'transaction_id': 'TRX-f30bfd6e4c54414c848ee24d42ab0731', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '302.49', 'balance_change': '302.49', 'currency': 'USD'}
+Kafka offset committed: 56
+Analytics result saved: EVT-feae71eba895407b8ebe693300cd6002
+{'event_id': 'EVT-feae71eba895407b8ebe693300cd6002', 'transaction_id': 'TRX-b97c3b0f5cc349d0b0c53943dfa22d5f', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '211.44', 'balance_change': '-211.44', 'currency': 'USD'}
+Kafka offset committed: 57
+Analytics result saved: EVT-a36fa46d569d45eb928b890125fbb188
+{'event_id': 'EVT-a36fa46d569d45eb928b890125fbb188', 'transaction_id': 'TRX-77c1da4f392543948872cdcc020279c2', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '892.67', 'balance_change': '-892.67', 'currency': 'USD'}
+Kafka offset committed: 146
+Analytics result saved: EVT-97321afbbe9040abac82ad62b3ca1086
+{'event_id': 'EVT-97321afbbe9040abac82ad62b3ca1086', 'transaction_id': 'TRX-7131aff6619d42d2a4d10f5c8c943373', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '899.81', 'balance_change': '899.81', 'currency': 'USD'}
+Kafka offset committed: 58
+Analytics result saved: EVT-98aff1b21c3f4aea892bef1886ae0d09
+{'event_id': 'EVT-98aff1b21c3f4aea892bef1886ae0d09', 'transaction_id': 'TRX-eb9426743aa94b7ca7aab9792e4b284b', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '66.61', 'balance_change': '-66.61', 'currency': 'USD'}
+Kafka offset committed: 147
+Analytics result saved: EVT-09c9c96dc2214c37a66adfa7631e007d
+{'event_id': 'EVT-09c9c96dc2214c37a66adfa7631e007d', 'transaction_id': 'TRX-70683d65ad60440e9141986004242912', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '157.78', 'balance_change': '-157.78', 'currency': 'USD'}
+Kafka offset committed: 148
+Analytics result saved: EVT-5c4396acb7b74c9db0883a661edf4cb9
+{'event_id': 'EVT-5c4396acb7b74c9db0883a661edf4cb9', 'transaction_id': 'TRX-ca2a12ca7ab3443ca2dce3f78eac5e37', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '850.31', 'balance_change': '850.31', 'currency': 'USD'}
+Kafka offset committed: 149
+Analytics result saved: EVT-067f05f5b7df4db78df5bd3381693eb8
+{'event_id': 'EVT-067f05f5b7df4db78df5bd3381693eb8', 'transaction_id': 'TRX-c8def0e47a8c425eb321fb71f1bf06ab', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '385.65', 'balance_change': '-385.65', 'currency': 'USD'}
+Kafka offset committed: 150
+Analytics result saved: EVT-c3d80eac6f2d445697e7823dba6942da
+{'event_id': 'EVT-c3d80eac6f2d445697e7823dba6942da', 'transaction_id': 'TRX-498ad4eb7a18451985831a4359999b06', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '172.67', 'balance_change': '-172.67', 'currency': 'USD'}
+Kafka offset committed: 59
+Analytics result saved: EVT-47e7675d0c5b45a8b68ab6aa808ae27e
+{'event_id': 'EVT-47e7675d0c5b45a8b68ab6aa808ae27e', 'transaction_id': 'TRX-2bc8bf84afdc482893ef03e527407f93', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '988.75', 'balance_change': '988.75', 'currency': 'USD'}
+Kafka offset committed: 151
+Analytics result saved: EVT-447af777d8e747a0bf2dd72c0beceb04
+{'event_id': 'EVT-447af777d8e747a0bf2dd72c0beceb04', 'transaction_id': 'TRX-76da18f4587849098ba1595bcb7b7e4b', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '447.54', 'balance_change': '447.54', 'currency': 'USD'}
+Kafka offset committed: 152
+Analytics result saved: EVT-d9c24e6f4c91424784866f702d638779
+{'event_id': 'EVT-d9c24e6f4c91424784866f702d638779', 'transaction_id': 'TRX-8cbc6ea289704050bea2702660f24dfa', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '780.45', 'balance_change': '780.45', 'currency': 'USD'}
+Kafka offset committed: 60
+Analytics result saved: EVT-828e5c7cf5d04491a63916541f5b0186
+{'event_id': 'EVT-828e5c7cf5d04491a63916541f5b0186', 'transaction_id': 'TRX-5e586d858bfe415ca844d0d57c3b84c7', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '339.35', 'balance_change': '339.35', 'currency': 'USD'}
+Kafka offset committed: 153
+Analytics result saved: EVT-b72dd6efe8414469801df65d16edea22
+{'event_id': 'EVT-b72dd6efe8414469801df65d16edea22', 'transaction_id': 'TRX-3a3fc79f8b90400d852c88e41720f971', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '865.57', 'balance_change': '865.57', 'currency': 'USD'}
+Kafka offset committed: 154
+Analytics result saved: EVT-268e50a69e9e4fdb9c01619435fae1d5
+{'event_id': 'EVT-268e50a69e9e4fdb9c01619435fae1d5', 'transaction_id': 'TRX-84e4297775d8400eb54e31905017561f', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '919.57', 'balance_change': '919.57', 'currency': 'USD'}
+Kafka offset committed: 155
+Analytics result saved: EVT-fb6ffb69cf0c416f91241a2f93f3b17f
+{'event_id': 'EVT-fb6ffb69cf0c416f91241a2f93f3b17f', 'transaction_id': 'TRX-a624e176d58243e1a152c1f49f4aced1', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '399.10', 'balance_change': '399.10', 'currency': 'USD'}
+Kafka offset committed: 61
+Analytics result saved: EVT-0e946e7ba9c546e5a6863cc4c0ba352a
+{'event_id': 'EVT-0e946e7ba9c546e5a6863cc4c0ba352a', 'transaction_id': 'TRX-281e44086acb4c68b84c4f527f913a30', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '743.63', 'balance_change': '-743.63', 'currency': 'USD'}
+Kafka offset committed: 156
+Analytics result saved: EVT-b16dfc886cfd400cb820cfe3278a81d7
+{'event_id': 'EVT-b16dfc886cfd400cb820cfe3278a81d7', 'transaction_id': 'TRX-8e29488ebb6f4276947f767f5ff02f9d', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '32.15', 'balance_change': '-32.15', 'currency': 'USD'}
+Kafka offset committed: 62
+Analytics result saved: EVT-be63aefe5fc3411a9385349aabe36900
+{'event_id': 'EVT-be63aefe5fc3411a9385349aabe36900', 'transaction_id': 'TRX-75a7032606be4a9d83c5d51ccfee2429', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '763.59', 'balance_change': '763.59', 'currency': 'USD'}
+Kafka offset committed: 63
+Analytics result saved: EVT-7b0ae99682884d00b8a898d904c2df92
+{'event_id': 'EVT-7b0ae99682884d00b8a898d904c2df92', 'transaction_id': 'TRX-07ebd3ea86d743458d3d741c81143696', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '573.25', 'balance_change': '573.25', 'currency': 'USD'}
+Kafka offset committed: 64
+Analytics result saved: EVT-9cc0888005e247688cdaa6bdf354e716
+{'event_id': 'EVT-9cc0888005e247688cdaa6bdf354e716', 'transaction_id': 'TRX-2ca730eef63545bfb80c037eed5d908c', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '323.21', 'balance_change': '-323.21', 'currency': 'USD'}
+Kafka offset committed: 157
+Analytics result saved: EVT-7a63693b711c42908bb33214f32da157
+{'event_id': 'EVT-7a63693b711c42908bb33214f32da157', 'transaction_id': 'TRX-dfef60a14bab43d6b366e36571d5c122', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '337.13', 'balance_change': '337.13', 'currency': 'USD'}
+Kafka offset committed: 158
+Analytics result saved: EVT-ef8b19fc3c544b8eb1790590f10e9f2c
+{'event_id': 'EVT-ef8b19fc3c544b8eb1790590f10e9f2c', 'transaction_id': 'TRX-93943f100f77460589faa86df3e3cafd', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '75.91', 'balance_change': '75.91', 'currency': 'USD'}
+Kafka offset committed: 65
+Analytics result saved: EVT-5fb4c5918389481c8205e5d99236e172
+{'event_id': 'EVT-5fb4c5918389481c8205e5d99236e172', 'transaction_id': 'TRX-4a681c6a56774c3db12cb8cd30541731', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '973.93', 'balance_change': '-973.93', 'currency': 'USD'}
+Kafka offset committed: 159
+Analytics result saved: EVT-b3944de76390483bbe4512e29f07ab70
+{'event_id': 'EVT-b3944de76390483bbe4512e29f07ab70', 'transaction_id': 'TRX-aa22de2ad7ea46899320eaf2d6c74e34', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '295.83', 'balance_change': '295.83', 'currency': 'USD'}
+Kafka offset committed: 66
+Analytics result saved: EVT-67cb4149c05a4d5dbb759c5bcdd9a04e
+{'event_id': 'EVT-67cb4149c05a4d5dbb759c5bcdd9a04e', 'transaction_id': 'TRX-99ad68d05ae1452db918e5e9626cb9fb', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '310.79', 'balance_change': '310.79', 'currency': 'USD'}
+Kafka offset committed: 160
+Analytics result saved: EVT-f33c68caaf7949f6a5337926c1e1ae1a
+{'event_id': 'EVT-f33c68caaf7949f6a5337926c1e1ae1a', 'transaction_id': 'TRX-c5269b5dca924194a00c9d5eb3dacd63', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '600.91', 'balance_change': '-600.91', 'currency': 'USD'}
+Kafka offset committed: 161
+Analytics result saved: EVT-6e73aae95c1c49e8b556c7c811f4f3bb
+{'event_id': 'EVT-6e73aae95c1c49e8b556c7c811f4f3bb', 'transaction_id': 'TRX-433a27dcf61e4463858ae542ea9f5768', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '882.43', 'balance_change': '-882.43', 'currency': 'USD'}
+Kafka offset committed: 67
+Analytics result saved: EVT-7fd38512a38a4206a84354c762ba4e82
+{'event_id': 'EVT-7fd38512a38a4206a84354c762ba4e82', 'transaction_id': 'TRX-2bcba7184f2740cc8bacb0bc138f2a48', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '673.32', 'balance_change': '673.32', 'currency': 'USD'}
+Kafka offset committed: 68
+Analytics result saved: EVT-dd08409efb1f478cadc3677c32465d64
+{'event_id': 'EVT-dd08409efb1f478cadc3677c32465d64', 'transaction_id': 'TRX-b4d238c8105044cba66e3c031e1f1c1f', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '331.98', 'balance_change': '-331.98', 'currency': 'USD'}
+Kafka offset committed: 69
+Analytics result saved: EVT-bc2177f9f968411c844dbf05a2f22910
+{'event_id': 'EVT-bc2177f9f968411c844dbf05a2f22910', 'transaction_id': 'TRX-1ead3c6def3245219b977abcb0142713', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '831.47', 'balance_change': '-831.47', 'currency': 'USD'}
+Kafka offset committed: 162
+Analytics result saved: EVT-3e767b5931c5491abed23f6e02ca98a5
+{'event_id': 'EVT-3e767b5931c5491abed23f6e02ca98a5', 'transaction_id': 'TRX-e304a39ad2784f6584d7b7e4b911e6b6', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '32.13', 'balance_change': '-32.13', 'currency': 'USD'}
+Kafka offset committed: 163
+Analytics result saved: EVT-0661323e14b34a59a66dfe52f9dff62b
+{'event_id': 'EVT-0661323e14b34a59a66dfe52f9dff62b', 'transaction_id': 'TRX-66343be9c9214517ad0a0b65245d5753', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '583.55', 'balance_change': '-583.55', 'currency': 'USD'}
+Kafka offset committed: 164
+Analytics result saved: EVT-a8c7844bb8364242aab85c3e8379f827
+{'event_id': 'EVT-a8c7844bb8364242aab85c3e8379f827', 'transaction_id': 'TRX-dd82375f8fed47bea5cf07f66a3c2386', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '469.97', 'balance_change': '469.97', 'currency': 'USD'}
+Kafka offset committed: 70
+Analytics result saved: EVT-5f277f4fd0b64c5799c82dd5c2103d1f
+{'event_id': 'EVT-5f277f4fd0b64c5799c82dd5c2103d1f', 'transaction_id': 'TRX-3595275a1a8a4c82bccb69f1aad5b01e', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '166.36', 'balance_change': '-166.36', 'currency': 'USD'}
+Kafka offset committed: 71
+Analytics result saved: EVT-beb63ee6afdf4bf2acfa46eed7d874f9
+{'event_id': 'EVT-beb63ee6afdf4bf2acfa46eed7d874f9', 'transaction_id': 'TRX-4990ef28a2cf4afbb49d1d321d4a0b34', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '397.18', 'balance_change': '397.18', 'currency': 'USD'}
+Kafka offset committed: 165
+Analytics result saved: EVT-4fdfb390902b4c7cb635d27a677984b7
+{'event_id': 'EVT-4fdfb390902b4c7cb635d27a677984b7', 'transaction_id': 'TRX-8868d451457e44b8b2956a1db5128bb7', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '966.57', 'balance_change': '966.57', 'currency': 'USD'}
+Kafka offset committed: 166
+Analytics result saved: EVT-4de09bcb2dc64559874b3a377c314165
+{'event_id': 'EVT-4de09bcb2dc64559874b3a377c314165', 'transaction_id': 'TRX-97d05c0170d4428cb573ca1d5dfd361a', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '445.69', 'balance_change': '-445.69', 'currency': 'USD'}
+Kafka offset committed: 72
+Analytics result saved: EVT-4d44aa192cef490bba6c41427c8d21c0
+{'event_id': 'EVT-4d44aa192cef490bba6c41427c8d21c0', 'transaction_id': 'TRX-30b850b8e5b64069aa14b1f6f06f11d2', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '281.52', 'balance_change': '-281.52', 'currency': 'USD'}
+Kafka offset committed: 167
+Analytics result saved: EVT-b4646e6303b240a0a0d3dafdfda444c4
+{'event_id': 'EVT-b4646e6303b240a0a0d3dafdfda444c4', 'transaction_id': 'TRX-57ec31190de94183a2ed5e18c0a68e9d', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '460.20', 'balance_change': '-460.20', 'currency': 'USD'}
+Kafka offset committed: 168
+Analytics result saved: EVT-ac2468aa9e4b4576a66c94c7051ec8e4
+{'event_id': 'EVT-ac2468aa9e4b4576a66c94c7051ec8e4', 'transaction_id': 'TRX-7487bbb760d440bf92ce51a36a1871bb', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '142.27', 'balance_change': '-142.27', 'currency': 'USD'}
+Kafka offset committed: 169
+Analytics result saved: EVT-501c4ed735524510a60f1b1c3bc3be3c
+{'event_id': 'EVT-501c4ed735524510a60f1b1c3bc3be3c', 'transaction_id': 'TRX-7e8039210f1b4fecbfd20dedb14e47b7', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '489.19', 'balance_change': '489.19', 'currency': 'USD'}
+Kafka offset committed: 170
+Analytics result saved: EVT-1ab10c3535ed408999c749442134db4b
+{'event_id': 'EVT-1ab10c3535ed408999c749442134db4b', 'transaction_id': 'TRX-1a1b752a7fc44beaba9400e4843c1481', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '372.94', 'balance_change': '-372.94', 'currency': 'USD'}
+Kafka offset committed: 171
+Analytics result saved: EVT-cfad422fef454378a13ab03546929ef4
+{'event_id': 'EVT-cfad422fef454378a13ab03546929ef4', 'transaction_id': 'TRX-eca0fc2194b744a79e69044642715610', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '555.22', 'balance_change': '-555.22', 'currency': 'USD'}
+Kafka offset committed: 73
+Analytics result saved: EVT-3fe8ed45b2d54ff385775657427e40a8
+{'event_id': 'EVT-3fe8ed45b2d54ff385775657427e40a8', 'transaction_id': 'TRX-07246788a9eb4340b51ced9f96ad9844', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '705.05', 'balance_change': '705.05', 'currency': 'USD'}
+Kafka offset committed: 172
+Analytics result saved: EVT-25a167a95bab40c99d2be023f42cb4f0
+{'event_id': 'EVT-25a167a95bab40c99d2be023f42cb4f0', 'transaction_id': 'TRX-08a6ff4375c549efa4fcae2fb5c1c7d7', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '80.35', 'balance_change': '80.35', 'currency': 'USD'}
+Kafka offset committed: 173
+Analytics result saved: EVT-9e6ca427f23346f8b34761538a665bfb
+{'event_id': 'EVT-9e6ca427f23346f8b34761538a665bfb', 'transaction_id': 'TRX-6c59a01ed5b748d2a6f91fd0f540cea6', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '108.22', 'balance_change': '-108.22', 'currency': 'USD'}
+Kafka offset committed: 174
+Analytics result saved: EVT-08ff55c488dd4fcf8d680606656c1c7c
+{'event_id': 'EVT-08ff55c488dd4fcf8d680606656c1c7c', 'transaction_id': 'TRX-f38f54a096c440b09971e1037f70b88e', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '94.77', 'balance_change': '94.77', 'currency': 'USD'}
+Kafka offset committed: 175
+Analytics result saved: EVT-eaa1e98b097d4cb99a402ed5efc1094b
+{'event_id': 'EVT-eaa1e98b097d4cb99a402ed5efc1094b', 'transaction_id': 'TRX-8fbf6ac72b264fe889cceb48510c5f13', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '946.01', 'balance_change': '-946.01', 'currency': 'USD'}
+Kafka offset committed: 176
+Analytics result saved: EVT-b7c5ad8970934765be41db863b43b391
+{'event_id': 'EVT-b7c5ad8970934765be41db863b43b391', 'transaction_id': 'TRX-4a2c3aab0fc54f07a39a13293d1f0bbf', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '378.51', 'balance_change': '-378.51', 'currency': 'USD'}
+Kafka offset committed: 177
+Analytics result saved: EVT-a4dfcf4e8c9c441ab8747bd5cb325a78
+{'event_id': 'EVT-a4dfcf4e8c9c441ab8747bd5cb325a78', 'transaction_id': 'TRX-072e3cce13864d098389e1db6d543cee', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '968.46', 'balance_change': '968.46', 'currency': 'USD'}
+Kafka offset committed: 178
+Analytics result saved: EVT-6ad5764b9c8d44c4847c5124ee7568a9
+{'event_id': 'EVT-6ad5764b9c8d44c4847c5124ee7568a9', 'transaction_id': 'TRX-bdec3b5cbb134cfe81eb85dc07043e83', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '111.99', 'balance_change': '111.99', 'currency': 'USD'}
+Kafka offset committed: 179
+Analytics result saved: EVT-7b507b227d48444f81c3d24d9c811c0f
+{'event_id': 'EVT-7b507b227d48444f81c3d24d9c811c0f', 'transaction_id': 'TRX-0b42dbecbf91409ab30c7a15c5409ba4', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '191.99', 'balance_change': '-191.99', 'currency': 'USD'}
+Kafka offset committed: 74
+Analytics result saved: EVT-a755ab762ef642ada15df31920da4053
+{'event_id': 'EVT-a755ab762ef642ada15df31920da4053', 'transaction_id': 'TRX-b5c8e5675bb04e1a92ebcab38fe9fc8f', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '969.62', 'balance_change': '-969.62', 'currency': 'USD'}
+Kafka offset committed: 180
+Analytics result saved: EVT-3b867a3824b04d73bd1f2ad084357083
+{'event_id': 'EVT-3b867a3824b04d73bd1f2ad084357083', 'transaction_id': 'TRX-06ba2a4ffb3840088b024b136cac7a0f', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '604.07', 'balance_change': '604.07', 'currency': 'USD'}
+Kafka offset committed: 181
+Analytics result saved: EVT-76b2d3df163842ecb66b2bfded2652ec
+{'event_id': 'EVT-76b2d3df163842ecb66b2bfded2652ec', 'transaction_id': 'TRX-fb1cd7010f724fe8825546efc507923b', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '43.26', 'balance_change': '-43.26', 'currency': 'USD'}
+Kafka offset committed: 182
+Analytics result saved: EVT-2ad99150b8bd4cc6b9908185faa4ecf9
+{'event_id': 'EVT-2ad99150b8bd4cc6b9908185faa4ecf9', 'transaction_id': 'TRX-ba59ddd713a5470b98bcdbd844747a97', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '705.64', 'balance_change': '705.64', 'currency': 'USD'}
+Kafka offset committed: 183
+Analytics result saved: EVT-33f121f548ed4116a04636066a90e067
+{'event_id': 'EVT-33f121f548ed4116a04636066a90e067', 'transaction_id': 'TRX-a688d825438a4d6f8772bf5500415900', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '746.50', 'balance_change': '-746.50', 'currency': 'USD'}
+Kafka offset committed: 184
+Analytics result saved: EVT-98427b67a7b74384bf4dd741088fddda
+{'event_id': 'EVT-98427b67a7b74384bf4dd741088fddda', 'transaction_id': 'TRX-0df24eaacb734bedb0c096c2ffd8e321', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '793.75', 'balance_change': '793.75', 'currency': 'USD'}
+Kafka offset committed: 185
+Analytics result saved: EVT-c235b69d1e4643c29f0c1a9180bcc382
+{'event_id': 'EVT-c235b69d1e4643c29f0c1a9180bcc382', 'transaction_id': 'TRX-a34f056ba0724a72a8ec4ec8cc61e293', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '179.17', 'balance_change': '179.17', 'currency': 'USD'}
+Kafka offset committed: 186
+Analytics result saved: EVT-782196653a504f9489610eabdbc20257
+{'event_id': 'EVT-782196653a504f9489610eabdbc20257', 'transaction_id': 'TRX-5f8e9a289b1a41aba2e0a8831bc29585', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '123.77', 'balance_change': '-123.77', 'currency': 'USD'}
+Kafka offset committed: 187
+Analytics result saved: EVT-26c8e9b551154bf98dc15ab632b262d8
+{'event_id': 'EVT-26c8e9b551154bf98dc15ab632b262d8', 'transaction_id': 'TRX-3504786265c546d2acf79c88d091f8b7', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '659.67', 'balance_change': '-659.67', 'currency': 'USD'}
+Kafka offset committed: 75
+Analytics result saved: EVT-bb9c725c61fb4831a459ae16eae7cd6e
+{'event_id': 'EVT-bb9c725c61fb4831a459ae16eae7cd6e', 'transaction_id': 'TRX-8084e3743ef94202aba00a6aa76fa0a2', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '999.22', 'balance_change': '-999.22', 'currency': 'USD'}
+Kafka offset committed: 188
+Analytics result saved: EVT-f8f04dc8f292402d839993d33899fbea
+{'event_id': 'EVT-f8f04dc8f292402d839993d33899fbea', 'transaction_id': 'TRX-06f0cc64d84f427d8a1e88e2eedb1cab', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '302.67', 'balance_change': '-302.67', 'currency': 'USD'}
+Kafka offset committed: 189
+Analytics result saved: EVT-0ac822f9812546588b7094b020764410
+{'event_id': 'EVT-0ac822f9812546588b7094b020764410', 'transaction_id': 'TRX-9d8cbc3182f447aaa7edbaca86a1eb2a', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '313.75', 'balance_change': '-313.75', 'currency': 'USD'}
+Kafka offset committed: 190
+Analytics result saved: EVT-cde9016c25ba4930bda56b51271b4796
+{'event_id': 'EVT-cde9016c25ba4930bda56b51271b4796', 'transaction_id': 'TRX-4579821b26bd4216a1280b941fce1d82', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '331.28', 'balance_change': '-331.28', 'currency': 'USD'}
+Kafka offset committed: 191
+Analytics result saved: EVT-4fe122c6133a4fd1a5a582c252fceff7
+{'event_id': 'EVT-4fe122c6133a4fd1a5a582c252fceff7', 'transaction_id': 'TRX-348ed521f89a4fe095e8916735768526', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '941.31', 'balance_change': '-941.31', 'currency': 'USD'}
+Kafka offset committed: 192
+Analytics result saved: EVT-4e5ebd38cb504b99ab3efedbee5a9c15
+{'event_id': 'EVT-4e5ebd38cb504b99ab3efedbee5a9c15', 'transaction_id': 'TRX-60d62dc9125c4e9ab1af30c5d22b9bf8', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '999.19', 'balance_change': '-999.19', 'currency': 'USD'}
+Kafka offset committed: 76
+Analytics result saved: EVT-1655d526587a45ab9bcd4b0730224b52
+{'event_id': 'EVT-1655d526587a45ab9bcd4b0730224b52', 'transaction_id': 'TRX-e2a5a347bb1743ffa41db8028c5627a9', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '948.08', 'balance_change': '-948.08', 'currency': 'USD'}
+Kafka offset committed: 193
+Analytics result saved: EVT-a34104b60b914fdaa429c7c7ef1181ec
+{'event_id': 'EVT-a34104b60b914fdaa429c7c7ef1181ec', 'transaction_id': 'TRX-c501a60d6b254045991e4b4dde1fd625', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '339.11', 'balance_change': '-339.11', 'currency': 'USD'}
+Kafka offset committed: 194
+Analytics result saved: EVT-1d137f49fd1342068889da1ae7082d63
+{'event_id': 'EVT-1d137f49fd1342068889da1ae7082d63', 'transaction_id': 'TRX-0bb950cedd11415aa700c0cf2bcd2704', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '146.61', 'balance_change': '-146.61', 'currency': 'USD'}
+Kafka offset committed: 195
+Analytics result saved: EVT-1b2eda7b45094ef6910ab8f94d419a17
+{'event_id': 'EVT-1b2eda7b45094ef6910ab8f94d419a17', 'transaction_id': 'TRX-6d18e914471b4cde99e0a006a39e91cb', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '375.79', 'balance_change': '-375.79', 'currency': 'USD'}
+Kafka offset committed: 196
+Analytics result saved: EVT-ced3156ebcb2436cb903e02a069aca9e
+{'event_id': 'EVT-ced3156ebcb2436cb903e02a069aca9e', 'transaction_id': 'TRX-2ac781938dd741db864bf329b9ebaeed', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '942.05', 'balance_change': '-942.05', 'currency': 'USD'}
+Kafka offset committed: 197
+Analytics result saved: EVT-d13a810a6c9741d7853f850d59133a62
+{'event_id': 'EVT-d13a810a6c9741d7853f850d59133a62', 'transaction_id': 'TRX-1ecb1345995249f8afa49e386c75557a', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '83.20', 'balance_change': '83.20', 'currency': 'USD'}
+Kafka offset committed: 77
+Analytics result saved: EVT-0e182119ab2f4a1982c7c82235eff65d
+{'event_id': 'EVT-0e182119ab2f4a1982c7c82235eff65d', 'transaction_id': 'TRX-48b0b47ead5a4a868198aa4bb850d5cb', 'account_id': 'A0001', 'transaction_type': 'WITHDRAWAL', 'amount': '227.58', 'balance_change': '-227.58', 'currency': 'USD'}
+Kafka offset committed: 198
+Analytics result saved: EVT-be3cebb6d80e4187b6a9c58ec62b5d46
+{'event_id': 'EVT-be3cebb6d80e4187b6a9c58ec62b5d46', 'transaction_id': 'TRX-3b813614a53f4007ac9e453a57e46357', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '40.05', 'balance_change': '40.05', 'currency': 'USD'}
+Kafka offset committed: 199
+Analytics result saved: EVT-3aa2dd418f8a459d825c60280c0d523e
+{'event_id': 'EVT-3aa2dd418f8a459d825c60280c0d523e', 'transaction_id': 'TRX-22181477fe5f48dc98e65f789891ef33', 'account_id': 'A0002', 'transaction_type': 'DEPOSIT', 'amount': '73.04', 'balance_change': '73.04', 'currency': 'USD'}
+Kafka offset committed: 200
+Analytics result saved: EVT-03d23881ae7146629891d620eee4aa49
+{'event_id': 'EVT-03d23881ae7146629891d620eee4aa49', 'transaction_id': 'TRX-b6338082c764416ba3b7fa3d285ea189', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '457.38', 'balance_change': '-457.38', 'currency': 'USD'}
+Kafka offset committed: 201
+Analytics result saved: EVT-11282ee664634545a8dc66eafc61ca61
+{'event_id': 'EVT-11282ee664634545a8dc66eafc61ca61', 'transaction_id': 'TRX-89811b9bd7034ad9a847715257b63c37', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '518.42', 'balance_change': '-518.42', 'currency': 'USD'}
+Kafka offset committed: 78
+Analytics result saved: EVT-645947c7cc254f728e33f8c034d4ab0b
+{'event_id': 'EVT-645947c7cc254f728e33f8c034d4ab0b', 'transaction_id': 'TRX-869beae0d55e4e85aa1d4a77538dc999', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '404.02', 'balance_change': '-404.02', 'currency': 'USD'}
+Kafka offset committed: 79
+Analytics result saved: EVT-b19b430c4c2d4add89841706553ad9ca
+{'event_id': 'EVT-b19b430c4c2d4add89841706553ad9ca', 'transaction_id': 'TRX-7979c5679ec84e19a4a3436729b1d897', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '315.81', 'balance_change': '315.81', 'currency': 'USD'}
+Kafka offset committed: 80
+Analytics result saved: EVT-31c6716c965943418a5a74d5fb8150a7
+{'event_id': 'EVT-31c6716c965943418a5a74d5fb8150a7', 'transaction_id': 'TRX-7ec81b67bc5e49259140b665a12fd1ad', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '174.69', 'balance_change': '-174.69', 'currency': 'USD'}
+Kafka offset committed: 202
+Analytics result saved: EVT-446d8563b54c4780af7caf9447105815
+{'event_id': 'EVT-446d8563b54c4780af7caf9447105815', 'transaction_id': 'TRX-294b21730ca94c9db58f8ee215057789', 'account_id': 'A0002', 'transaction_type': 'WITHDRAWAL', 'amount': '734.18', 'balance_change': '-734.18', 'currency': 'USD'}
+Kafka offset committed: 203
+Analytics result saved: EVT-4f6148d4e1ff4ce8a746fbb4eae89ff4
+{'event_id': 'EVT-4f6148d4e1ff4ce8a746fbb4eae89ff4', 'transaction_id': 'TRX-60311a63ef9b4b5b82ec6939fc3ecee9', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '515.05', 'balance_change': '515.05', 'currency': 'USD'}
+Kafka offset committed: 204
+Analytics result saved: EVT-e69920fbad8c4403ae9bc6ed866aac74
+{'event_id': 'EVT-e69920fbad8c4403ae9bc6ed866aac74', 'transaction_id': 'TRX-bd71d743313b4c6285ed528f46c00793', 'account_id': 'A0005', 'transaction_type': 'WITHDRAWAL', 'amount': '189.67', 'balance_change': '-189.67', 'currency': 'USD'}
+Kafka offset committed: 205
+Analytics result saved: EVT-e578542b7df944e1a9cd35bb22deb650
+{'event_id': 'EVT-e578542b7df944e1a9cd35bb22deb650', 'transaction_id': 'TRX-89098eeb914a44c8889f8be6f2cdfb1d', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '421.59', 'balance_change': '421.59', 'currency': 'USD'}
+Kafka offset committed: 81
+Analytics result saved: EVT-590f0d631d6149acbd9d76a3dd94bd5d
+{'event_id': 'EVT-590f0d631d6149acbd9d76a3dd94bd5d', 'transaction_id': 'TRX-39e835aa815a4882a532c65e2ffb0360', 'account_id': 'A0004', 'transaction_type': 'WITHDRAWAL', 'amount': '959.60', 'balance_change': '-959.60', 'currency': 'USD'}
+Kafka offset committed: 82
+Analytics result saved: EVT-ca8633201a754cd59058230a63a2c57b
+{'event_id': 'EVT-ca8633201a754cd59058230a63a2c57b', 'transaction_id': 'TRX-9b2882cd146441868a856781de249a54', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '79.39', 'balance_change': '79.39', 'currency': 'USD'}
+Kafka offset committed: 206
+Analytics result saved: EVT-01bb554315a247079262ae37d40b7444
+{'event_id': 'EVT-01bb554315a247079262ae37d40b7444', 'transaction_id': 'TRX-1d78f6b6e0f54112a0b19b688c14796e', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '70.20', 'balance_change': '70.20', 'currency': 'USD'}
+Kafka offset committed: 207
+Analytics result saved: EVT-a6becf3f58724e22a5bc1df35e7e1e08
+{'event_id': 'EVT-a6becf3f58724e22a5bc1df35e7e1e08', 'transaction_id': 'TRX-fef8ae073d3e4d0880774b7b5548aa6c', 'account_id': 'A0005', 'transaction_type': 'DEPOSIT', 'amount': '81.80', 'balance_change': '81.80', 'currency': 'USD'}
+Kafka offset committed: 208
+Analytics result saved: EVT-9b1eadb8c5ba4674a1d82165566341d2
+{'event_id': 'EVT-9b1eadb8c5ba4674a1d82165566341d2', 'transaction_id': 'TRX-e130b89f260643b1940d7bfe6eecdf79', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '695.56', 'balance_change': '695.56', 'currency': 'USD'}
+Kafka offset committed: 209
+Analytics result saved: EVT-2376fbad81de4e34bcce1245268a79d5
+{'event_id': 'EVT-2376fbad81de4e34bcce1245268a79d5', 'transaction_id': 'TRX-914bebaae1a2432ca189dc26f8bc2291', 'account_id': 'A0001', 'transaction_type': 'DEPOSIT', 'amount': '731.11', 'balance_change': '731.11', 'currency': 'USD'}
+Kafka offset committed: 210
+Analytics result saved: EVT-8255f8e66e3840699b47bcf0ce5c762f
+{'event_id': 'EVT-8255f8e66e3840699b47bcf0ce5c762f', 'transaction_id': 'TRX-96274198fd1d4afd90d90aea6b56b9bb', 'account_id': 'A0004', 'transaction_type': 'DEPOSIT', 'amount': '473.92', 'balance_change': '473.92', 'currency': 'USD'}
+Kafka offset committed: 83
