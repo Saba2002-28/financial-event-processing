@@ -458,3 +458,10 @@ The current implementation uses a simplified financial transaction model:
 - The default deployment uses one replica per Consumer service; additional replicas can be configured for parallel processing.
 - Failed events sent to the DLQ require manual inspection and recovery.
 
+Links to Docker Hub Repositories:
+https://hub.docker.com/r/sabash81/financial-bonus-producer/tags
+https://hub.docker.com/r/sabash81/financial-fraud/tags
+https://hub.docker.com/r/sabash81/financial-producer/tags
+https://hub.docker.com/r/sabash81/financial-analytics/tags
+
+
